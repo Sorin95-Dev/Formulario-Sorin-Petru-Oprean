@@ -1,0 +1,205 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        /* Contenedor */
+        .form-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 100%;
+            padding: 32px;
+        }
+
+        .form-container__header {
+            margin-bottom: 24px;
+            text-align: center;
+        }
+
+        .form-container__title {
+            font-size: 24px;
+            font-weight: 600;
+            color: #1f2937;
+            margin-bottom: 4px;
+        }
+
+        .form-container__subtitle {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        /* Formulario */
+        .form__group {
+            margin-bottom: 20px;
+        }
+
+        .form__label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: #374151;
+            margin-bottom: 6px;
+        }
+
+        .form__input,
+        .form__select,
+        .form__textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 14px;
+            transition: border-color 0.2s;
+            font-family: inherit;
+        }
+
+        .form__input:focus,
+        .form__select:focus,
+        .form__textarea:focus {
+            outline: none;
+            border-color: #3b82f6;
+        }
+
+        .form__textarea {
+            resize: vertical;
+        }
+
+        .form__file {
+            width: 100%;
+            padding: 8px;
+            font-size: 14px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+        }
+
+        /* Radio buttons */
+        .form__radio-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .form__radio-label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .form__radio {
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+
+        .form__radio-label span {
+            font-size: 14px;
+            color: #374151;
+        }
+
+        /* Checkboxes */
+        .form__checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+        }
+
+        .form__checkbox-label {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        .form__checkbox-label--terms {
+            margin-top: 4px;
+        }
+
+        .form__checkbox {
+            width: 16px;
+            height: 16px;
+            cursor: pointer;
+        }
+
+        .form__checkbox-label span {
+            font-size: 14px;
+            color: #374151;
+        }
+
+        /* Range */
+        .form__range {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: #e5e7eb;
+            outline: none;
+            cursor: pointer;
+        }
+
+        .form__range::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            background: #3b82f6;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .form__range::-moz-range-thumb {
+            width: 18px;
+            height: 18px;
+            background: #3b82f6;
+            border-radius: 50%;
+            cursor: pointer;
+            border: none;
+        }
+
+        .form__range-labels {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 6px;
+            font-size: 12px;
+            color: #6b7280;
+        }
+
+        /* Botón */
+        .form__button {
+            width: 100%;
+            padding: 12px;
+            background: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .form__button:hover {
+            background: #2563eb;
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .form-container {
+                padding: 24px;
+            }
+
+            .form__radio-group {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .form__checkbox-group {
+                grid-template-columns: 1fr;
+            }
+        }
